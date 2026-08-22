@@ -202,7 +202,8 @@ filterwarnings = [
     # Filter `pytorch_lightning` warnings:
     "ignore:GPU available but not used:UserWarning",
     "error::DeprecationWarning",
-    "ignore::pyparsing.warnings.PyparsingDeprecationWarning",
+    "ignore:'oneOf' deprecated - use 'one_of':DeprecationWarning",
+    "ignore:'parseString' deprecated - use 'parse_string':DeprecationWarning",
 ]
 markers = [
     "rag: mark test as RAG test",
